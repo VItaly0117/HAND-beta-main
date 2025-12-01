@@ -1,0 +1,2 @@
+temperature,temperature_lower,temperature_upper,precipitation,precipitation_lower,precipitation_upper,wind_speed,wind_speed_lower,wind_speed_upper,humidity,humidity_lower,humidity_upper,snow_water,snow_water_lower,snow_water_upper,wscore,comfort_description
+29.867493002251244,28.954068366136802,30.632041769910145,0.08154888909712776,0.021486929223567888,0.14342922140789302,4.216664906971197,3.921073053114979,4.531390876855288,0.5282088268058943,0.4675483334293004,0.5953394762508681,0.0,-1.4930434921541205e-09,1.471584783180868e-09,3,😐 MODERATE - average comfort conditions

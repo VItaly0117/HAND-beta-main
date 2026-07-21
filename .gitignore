@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.Python
+build/
+dist/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# NASA Earthdata credentials
+.netrc
+.env
+
+# Downloaded GLDAS datasets (fetched on demand via earthaccess, see README)
+gldas_data/*.nc4
+gldas_data/*.nc
+!gldas_data/.gitkeep
+
+# Generated forecast outputs
+forecast_*.csv
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
